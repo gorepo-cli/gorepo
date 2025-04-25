@@ -6,7 +6,16 @@ import (
 )
 
 func main() {
-	askStr := prompt.New[int]()
-	v, _ := askStr.Ask("what is your name", 0, true)
+	askStr := prompt.New[string]()
+	v, _ := askStr.Select("what is your name", []prompt.SelectOption[string]{
+		{
+			Value:       "nohokd",
+			Description: "select nohokd",
+		},
+		{
+			Value:       "john",
+			Description: "select john",
+		},
+	}, false)
 	fmt.Println("===", v)
 }
