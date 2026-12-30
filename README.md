@@ -21,6 +21,8 @@
     <small>Don't get fooled, it's vastly under progress, for fun and for my personal projects (and you can join)</small>
   </p>
 
+  /!\ Project is not maintained
+
   <p>
 <a href="./REFERENCE.md">
         Reference
